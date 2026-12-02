@@ -221,6 +221,9 @@ const i18n = {
     'about.p4': 'En Noviembre del año 2004 el grupo decide vender la operación de retail a la empresa Cencosud, conservando la propiedad de los locales y centros comerciales, los que fueron entregados en arriendo.',
     'about.p5': 'Así en ese año nace la empresa de Inversiones Valcan cuyo principal objetivo es administrar los flujos producto de la operación de venta.',
     'about.p6': 'Desde entonces, Valcan ha diversificado sus inversiones consolidando un portafolio en sectores como real estate, agrícola, energía renovable y participación en distintas empresas, manteniéndose como un holding familiar con visión de largo plazo y presencia en Chile y Estados Unidos.',
+    'about.video_label': 'Video Institucional',
+    'about.video_title': 'Conoce al Grupo Valcan',
+    'about.video_fallback': 'Tu navegador no soporta la reproducción de video.',
     'about.chart': 'Supermercados Preferidos — Chile 2003',
     'about.source': 'Fuente: IBBO Investigación',
     // Fundador
@@ -420,6 +423,9 @@ const i18n = {
     'about.p4': 'In November 2004, the group decided to sell the retail operation to Cencosud, retaining ownership of the stores and shopping centers, which were leased out.',
     'about.p5': 'That same year, Inversiones Valcan was born with the primary objective of managing the cash flows from the sale operation.',
     'about.p6': 'Since then, Valcan has diversified its investments, consolidating a portfolio in sectors such as real estate, agriculture, renewable energy, and holdings in various companies, remaining a family holding with a long-term vision and presence in Chile and the United States.',
+    'about.video_label': 'Institutional Video',
+    'about.video_title': 'Get to Know Grupo Valcan',
+    'about.video_fallback': 'Your browser does not support video playback.',
     'about.chart': 'Preferred Supermarkets — Chile 2003',
     'about.source': 'Source: IBBO Research',
     // Fundador
