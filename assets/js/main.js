@@ -200,8 +200,8 @@ const i18n = {
     'port.tab_pe': 'Private Equity',
     'port.tab_parking': 'Parking',
     'port.badge_dev': 'EN DESARROLLO',
-    'port.stat1': 'M² EN RETAIL',
-    'port.stat1_m': 'M² EN RETAIL',
+    'port.stat1': 'M² GLA RETAIL',
+    'port.stat1_m': 'M² GLA RETAIL',
     'port.stat2': 'UNIDADES RESIDENCIALES',
     'port.stat2_m': 'UNIDADES RESID.',
     'port.stat3': 'EMPRESAS EN PORTAFOLIO',
@@ -402,8 +402,8 @@ const i18n = {
     'port.tab_pe': 'Private Equity',
     'port.tab_parking': 'Parking',
     'port.badge_dev': 'IN DEVELOPMENT',
-    'port.stat1': 'SQM IN RETAIL',
-    'port.stat1_m': 'SQM IN RETAIL',
+    'port.stat1': 'SQM GLA RETAIL',
+    'port.stat1_m': 'SQM GLA RETAIL',
     'port.stat2': 'RESIDENTIAL UNITS',
     'port.stat2_m': 'RESID. UNITS',
     'port.stat3': 'PORTFOLIO COMPANIES',
@@ -668,6 +668,72 @@ function renderFilters() {
   });
 }
 
+// ===== STATS POR CATEGORÍA (recuadros bajo el portafolio) =====
+// v = valor (string o {es,en}); l = etiqueta {es,en}; sm = valor descriptivo (texto más chico)
+const statsByCategory = {
+  'destacados': [
+    { v: '+50.000', l: { es: 'M² GLA retail', en: 'SQM GLA retail' } },
+    { v: '+1.500', l: { es: 'Unidades residenciales', en: 'Residential units' } },
+    { v: '+30', l: { es: 'Empresas', en: 'Companies' } },
+    { v: '+60', l: { es: 'Años de experiencia', en: 'Years of experience' } }
+  ],
+  'retail': [
+    { v: '+50.000', l: { es: 'M² GLA operativos', en: 'SQM GLA in operation' } },
+    { v: '+42.000', l: { es: 'M² en desarrollo', en: 'SQM in development' } },
+    { v: '11', l: { es: 'Centros comerciales', en: 'Shopping centers' } },
+    { v: { es: 'Multiformato', en: 'Multi-format' }, sm: true, l: { es: 'Comercial', en: 'Retail' } }
+  ],
+  'residencial': [
+    { v: '+1.500', l: { es: 'Unidades', en: 'Units' } },
+    { v: '7', l: { es: 'Proyectos', en: 'Projects' } },
+    { v: 'Multifamily', sm: true, l: { es: 'Y venta', en: 'And for sale' } },
+    { v: { es: 'Chile + EE.UU.', en: 'Chile + USA' }, sm: true, l: { es: 'Presencia', en: 'Presence' } }
+  ],
+  'hoteleria': [
+    { v: '352', l: { es: 'Habitaciones', en: 'Rooms' } },
+    { v: 'Hilton', sm: true, l: { es: 'Marca', en: 'Brand' } },
+    { v: 'Miami, FL', sm: true, l: { es: 'Ubicación', en: 'Location' } },
+    { v: { es: 'EE.UU.', en: 'USA' }, sm: true, l: { es: 'País', en: 'Country' } }
+  ],
+  'agricola': [
+    { v: '+6.000', l: { es: 'Hectáreas', en: 'Hectares' } },
+    { v: '3', l: { es: 'Fundos', en: 'Estates' } },
+    { v: 'Forestal', sm: true, l: { es: 'Y agrícola', en: 'And agricultural' } },
+    { v: 'Araucanía + Maule', sm: true, l: { es: 'Regiones', en: 'Regions' } }
+  ],
+  'energia': [
+    { v: '+US$50M', sm: true, l: { es: 'En proyectos', en: 'In projects' } },
+    { v: '23 MW', l: { es: 'Biomasa', en: 'Biomass' } },
+    { v: '75 MW', l: { es: 'Eólico', en: 'Wind' } },
+    { v: { es: 'Renovables', en: 'Renewables' }, sm: true, l: { es: 'Energía limpia', en: 'Clean energy' } }
+  ],
+  'private-equity': [
+    { v: '5', l: { es: 'Empresas', en: 'Companies' } },
+    { v: '+200', l: { es: 'Trabajadores', en: 'Employees' } },
+    { v: '4', l: { es: 'Sectores estratégicos', en: 'Strategic sectors' } },
+    { v: { es: 'Largo plazo', en: 'Long term' }, sm: true, l: { es: 'Visión', en: 'Vision' } }
+  ],
+  'parking': [
+    { v: '1.235', l: { es: 'Estacionamientos', en: 'Parking spaces' } },
+    { v: '+10', l: { es: 'Ubicaciones', en: 'Locations' } },
+    { v: { es: 'Urbana', en: 'Urban' }, sm: true, l: { es: 'Cobertura', en: 'Coverage' } },
+    { v: { es: 'Continua', en: 'Continuous' }, sm: true, l: { es: 'Operación', en: 'Operation' } }
+  ]
+};
+
+function renderStats() {
+  const el = document.getElementById('bento-stats');
+  if (!el) return;
+  const stats = statsByCategory[currentFilter] || statsByCategory['destacados'];
+  const tr = x => (typeof x === 'object' ? (x[currentLang] || x.es) : x);
+  el.innerHTML = stats.map(st => {
+    const numClass = 'bento-stat__num' + (st.sm ? ' bento-stat__num--sm' : '');
+    const numSize = st.sm ? '20px' : '32px';
+    const numPad = st.sm ? 'padding-top: 8px;' : '';
+    return `<div class="bento-stat" style="text-align: center;"><div class="${numClass}" style="color: #23bdbb; font-size: ${numSize}; font-weight: 500; line-height: 1; ${numPad}">${tr(st.v)}</div><div class="bento-stat__label" style="color: #B5D4F4; font-size: 11px; text-shadow: 0 1px 3px rgba(0,0,0,0.7); margin-top: 8px; letter-spacing: 1px; text-transform: uppercase;">${tr(st.l)}</div></div>`;
+  }).join('');
+}
+
 function renderPortfolio() {
   const container = document.getElementById('bento-cards');
   if (!container) return;
@@ -744,6 +810,7 @@ function renderPortfolio() {
 </div>`;
     }
   }).join('\n');
+  renderStats();
 }
 
 renderFilters();
