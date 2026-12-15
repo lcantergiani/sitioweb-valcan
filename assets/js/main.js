@@ -131,14 +131,14 @@ const i18n = {
     // Nav
     'nav.portfolio': 'Portafolio',
     'nav.companies': 'Empresas',
-    'nav.opportunities': 'Oportunidades',
+    'nav.opportunities': 'Locales y Terrenos',
     'nav.work': 'Trabaja con Nosotros',
     'nav.about': 'Nosotros',
     'nav.contact': 'Contacto',
     // Oportunidades
-    'oport.hero_label': 'Oportunidades',
-    'oport.hero_title': 'Oportunidades',
-    'oport.hero_subtitle': 'Locales comerciales disponibles y banco de terrenos',
+    'oport.hero_label': 'Locales y Terrenos',
+    'oport.hero_title': 'Locales y Terrenos',
+    'oport.hero_subtitle': 'Locales comerciales disponibles para arriendo y banco de terrenos',
     'oport.tab_locales': 'Locales Disponibles',
     'oport.tab_terrenos': 'Banco de Terrenos',
     'oport.locales_heading': 'Locales Disponibles',
@@ -166,17 +166,17 @@ const i18n = {
     'rubros.label': 'Nuestros Rubros',
     'rubros.title': 'Diversificación Estratégica',
     'rubros.re': 'Explotación Inmobiliaria',
-    'rubros.re_d': 'Administración y arriendo de propiedades comerciales y residenciales',
+    'rubros.re_d': 'Administración y arriendo de activos comerciales y residenciales, con una gestión orientada a la rentabilidad de largo plazo.',
     'rubros.dev': 'Proyectos Inmobiliarios',
-    'rubros.dev_d': 'Desarrollo integral de proyectos residenciales, comerciales y de usos mixtos',
+    'rubros.dev_d': 'Desarrollo integral de proyectos residenciales, comerciales y de usos mixtos, desde la concepción hasta la entrega.',
     'rubros.agr': 'Agricultura',
-    'rubros.agr_d': 'Explotación forestal, agrícola y producción de lácteos',
+    'rubros.agr_d': 'Explotación forestal y agrícola y producción de lácteos, con un manejo sustentable de nuestros predios.',
     'rubros.ene': 'Energía',
-    'rubros.ene_d': 'Financiamiento y desarrollo de proyectos de energías renovables no convencionales',
+    'rubros.ene_d': 'Financiamiento y desarrollo de proyectos de energías renovables no convencionales, aportando a una matriz más limpia.',
     'rubros.pe': 'Private Equity',
-    'rubros.pe_d': 'Fondos de inversión privado para financiar y apoyar proyectos innovadores',
+    'rubros.pe_d': 'Fondos de inversión privada para financiar y acompañar el crecimiento de proyectos innovadores.',
     'rubros.fin': 'Inversiones Financieras',
-    'rubros.fin_d': 'Gestión de portafolio y participación en instrumentos financieros de renta fija y variable',
+    'rubros.fin_d': 'Gestión de portafolio y participación en instrumentos financieros de renta fija y variable.',
     // Portafolio
     'port.label': 'Portafolio',
     'port.title': 'Proyectos Destacados',
@@ -215,12 +215,12 @@ const i18n = {
     // Quiénes Somos
     'about.label': 'Nuestra Historia',
     'about.title': 'Quiénes Somos',
-    'about.p1': 'Los comienzos del grupo empresarial se remontan a los años 1965 cuando su fundador Valentín Cantergiani inaugura un local de alimento con el nombre de "Establecimientos Montecarlo" que tenía una superficie de 38m2 y dos trabajadores.',
-    'about.p2': 'Con los años se inauguran varios locales más, sin embargo en el año 1982 el grupo decide transformar uno de sus locales más emblemáticos, ubicado en el centro de Santiago de Chile, a un Supermercado, llamándolo Supermercados Montecarlo.',
-    'about.p3': 'En el año 2004 esta cadena ya era una de las más importantes del país, contaba con más de 16 puntos de venta, ventas anuales por más de USD235 millones y más de 3000 trabajadores. Se caracterizaba por ser una de las cadenas más eficientes del país.',
-    'about.p4': 'En Noviembre del año 2004 el grupo decide vender la operación de retail a la empresa Cencosud, conservando la propiedad de los locales y centros comerciales, los que fueron entregados en arriendo.',
-    'about.p5': 'Así en ese año nace la empresa de Inversiones Valcan cuyo principal objetivo es administrar los flujos producto de la operación de venta.',
-    'about.p6': 'Desde entonces, Valcan ha diversificado sus inversiones consolidando un portafolio en sectores como real estate, agrícola, energía renovable y participación en distintas empresas, manteniéndose como un holding familiar con visión de largo plazo y presencia en Chile y Estados Unidos.',
+    'about.p1': 'Los orígenes del grupo se remontan a 1965, cuando su fundador, Valentín Cantergiani, inaugura un local de alimentos bajo el nombre de «Establecimientos Montecarlo», con una superficie de 38 m² y dos trabajadores.',
+    'about.p2': 'Con los años se sumaron nuevos locales y, en 1982, el grupo transformó uno de sus puntos más emblemáticos —en el centro de Santiago— en un supermercado, dando origen a Supermercados Montecarlo.',
+    'about.p3': 'Hacia 2004, la cadena era una de las más importantes del país: más de 16 puntos de venta, ventas anuales superiores a USD 235 millones y más de 3.000 trabajadores, reconocida como una de las operaciones más eficientes del sector.',
+    'about.p4': 'En noviembre de 2004, el grupo vendió la operación de retail a Cencosud, conservando la propiedad de los locales y centros comerciales, que pasaron a entregarse en arriendo.',
+    'about.p5': 'Ese mismo año nace Inversiones Valcan, con el objetivo de administrar y hacer crecer los flujos originados por la operación de venta.',
+    'about.p6': 'Desde entonces, Valcan ha diversificado sus inversiones, consolidando un portafolio en real estate, agrícola, energía renovable y participación en diversas compañías, manteniéndose como un holding familiar con visión de largo plazo y presencia en Chile y Estados Unidos.',
     'about.video_label': 'Video Institucional',
     'about.video_title': 'Conoce al Grupo Valcan',
     'about.video_fallback': 'Tu navegador no soporta la reproducción de video.',
@@ -233,31 +233,31 @@ const i18n = {
     'timeline.label': 'Legado',
     'timeline.title': 'Hitos Valcan',
     'tl.h1': 'Establecimientos Montecarlo',
-    'tl.p1': 'Valentín Cantergiani inaugura el primer local de alimentos con 38m² y dos trabajadores',
+    'tl.p1': 'Valentín Cantergiani inaugura el primer local de alimentos, con 38 m² y dos trabajadores.',
     'tl.h2': 'Supermercados Montecarlo',
-    'tl.p2': 'El grupo transforma su local emblemático en Santiago en un supermercado',
+    'tl.p2': 'El grupo transforma su local emblemático del centro de Santiago en un supermercado.',
     'tl.h3': 'Premio ASACH',
-    'tl.p3': 'Reconocida como cadena destacada del año por la Asociación de Supermercados de Chile',
+    'tl.p3': 'Reconocida como la cadena destacada del año por la Asociación de Supermercados de Chile.',
     'tl.h4': 'Cámara de Comercio',
-    'tl.p4': 'Premio de la Cámara Nacional de Comercio por excelencia en el retail',
+    'tl.p4': 'Distinguida por la Cámara Nacional de Comercio por su excelencia en el retail.',
     'tl.h5': 'Nace Valcan Inversiones',
-    'tl.p5': 'Venta de la operación retail a Cencosud. Se funda Valcan para administrar las inversiones del grupo',
+    'tl.p5': 'Se vende la operación de retail a Cencosud y nace Valcan Inversiones para administrar las inversiones del grupo.',
     'tl.h6': 'Internacionalización del grupo',
-    'tl.p6': 'El grupo expande sus operaciones a Estados Unidos, marcando el inicio de su presencia internacional',
+    'tl.p6': 'El grupo expande sus operaciones a Estados Unidos, iniciando su presencia internacional.',
     'tl.h7': 'Holding Diversificado',
-    'tl.p7': 'Más de 40 años de trayectoria con presencia en Real Estate, Energía, Agrícola y Private Equity',
+    'tl.p7': 'Más de 60 años de trayectoria, con presencia en Real Estate, Energía, Agrícola y Private Equity.',
     // Premios
     'awards.label': 'Legado',
     'awards.title': 'Premios y Reconocimientos',
-    'awards.intro': 'Dentro de los logros obtenidos en los 22 años de retail se puede destacar:',
+    'awards.intro': 'Entre los logros alcanzados en 22 años de operación en retail, destacan:',
     'awards.t1': 'Premio ASACH',
-    'awards.t1d': 'Cadena destacada del año 1997',
+    'awards.t1d': 'Reconocimiento a la cadena destacada del año 1997.',
     'awards.t2': 'Cámara Nacional de Comercio',
-    'awards.t2d': 'Premio año 2000',
+    'awards.t2d': 'Distinción otorgada en el año 2000.',
     'awards.t3': 'Premio a la Capacitación',
-    'awards.t3d': 'Otorgado por la Cámara Nacional de Comercio',
+    'awards.t3d': 'Otorgado por la Cámara Nacional de Comercio.',
     // Footer
-    'footer.desc': 'Más de 40 años construyendo valor con excelencia, diversificación y un equipo de clase mundial.',
+    'footer.desc': 'Más de 60 años construyendo valor con excelencia, diversificación y un equipo de clase mundial.',
     'footer.companies': 'Empresas',
     'footer.contact': 'Contacto',
     'footer.copy': '&copy; 2026 Valcan Inversiones. Todos los derechos reservados.',
@@ -294,6 +294,25 @@ const i18n = {
     'emp.ab_d': 'Comercialización de rodados',
     'emp.lg_t': 'Sociedad Agrícola La Laguna',
     'emp.lg_d': 'Explotación forestal',
+    // Empresas page (contenido real)
+    'empp.label': 'Ecosistema',
+    'empp.title1': 'Empresas Administradas por Nosotros',
+    'empp.title2': 'Empresas en las que Tenemos Participación',
+    'empp.se_intro': 'Administra el arriendo de seis activos comerciales estratégicamente ubicados en la Región Metropolitana:',
+    'empp.mc_intro': 'Administra el arriendo de tres activos comerciales de alto flujo:',
+    'empp.vr': 'Gestiona una cartera de inversiones inmobiliarias en Chile y el extranjero, orientada a la generación de valor en el largo plazo.',
+    'empp.iv': 'Desarrolla y administra proyectos inmobiliarios propios, integrando todas las etapas del ciclo, desde la concepción hasta la operación.',
+    'empp.li': 'Sociedad agrícola orientada a la explotación forestal y agrícola, con un manejo sustentable de sus predios.',
+    'empp.pr': 'Opera los centros comerciales y demás activos del grupo, entregando servicios integrales de operación, comercialización, facturación, cobranza, mantención y administración de contratos.',
+    'empp.mm': 'Centro médico de reconocida trayectoria en la comuna de Maipú, ubicado en el edificio Jumbo Pajaritos.',
+    'empp.cl': 'Financia y desarrolla proyectos de energías renovables no convencionales, contribuyendo a la transición hacia una matriz energética más limpia.',
+    'empp.lv': 'Producción de lácteos, principalmente quesos, comercializados bajo las marcas Los Criadores y Longaví.',
+    'empp.cp': 'Fabricante de soluciones de packaging biodegradable y compostable, comprometido con el medio ambiente y la economía circular.',
+    'empp.wn': 'Desarrollo y fabricación de productos orgánicos, diseñados para el consumidor consciente de hoy.',
+    'empp.cf': 'Fondo de Inversión Privado que financia y apoya la gestión de proyectos innovadores con alto potencial de crecimiento.',
+    'empp.sa': 'Desarrolla proyectos inmobiliarios residenciales y de usos mixtos.',
+    'empp.hp': 'Fondo de Inversión Privado orientado al desarrollo de proyectos inmobiliarios.',
+    'empp.am': 'Marca de jugos, purés y snacks elaborados con frutas y vegetales 100% orgánicos, sin preservantes, colorantes ni azúcar añadida.',
     // Contacto page
     'contact.label': 'Contáctenos',
     'contact.title': 'Contacto',
@@ -314,7 +333,7 @@ const i18n = {
     'work.v1': 'Las personas primero',
     'work.v1d': 'Creemos que la clave del éxito está en las personas. Invertimos en el desarrollo profesional y personal de cada integrante de nuestro equipo.',
     'work.v2': 'Excelencia',
-    'work.v2d': 'Más de 40 años de trayectoria nos respaldan. Trabajamos con los más altos estándares en cada industria donde operamos.',
+    'work.v2d': 'Más de 60 años de trayectoria nos respaldan. Trabajamos con los más altos estándares en cada industria donde operamos.',
     'work.v3': 'Diversificación',
     'work.v3d': 'Oportunidades en Real Estate, Energía, Agricultura, Salud y Private Equity. Tu carrera puede crecer en múltiples direcciones.',
     'work.form_label': 'Postula',
@@ -333,14 +352,14 @@ const i18n = {
     // Nav
     'nav.portfolio': 'Portfolio',
     'nav.companies': 'Companies',
-    'nav.opportunities': 'Opportunities',
+    'nav.opportunities': 'Spaces & Land',
     'nav.work': 'Work with Us',
     'nav.about': 'About Us',
     'nav.contact': 'Contact',
     // Opportunities
-    'oport.hero_label': 'Opportunities',
-    'oport.hero_title': 'Opportunities',
-    'oport.hero_subtitle': 'Available commercial spaces and land bank',
+    'oport.hero_label': 'Spaces & Land',
+    'oport.hero_title': 'Spaces & Land',
+    'oport.hero_subtitle': 'Commercial spaces available for lease and land bank',
     'oport.tab_locales': 'Available Spaces',
     'oport.tab_terrenos': 'Land Bank',
     'oport.locales_heading': 'Available Spaces',
@@ -361,24 +380,24 @@ const i18n = {
     'oport.form_send': 'Send inquiry',
     // Hero
     'hero.subtitle': 'Grupo Valcan',
-    'hero.title': 'MORE THAN 60 YEARS CREATING VALUE',
+    'hero.title': 'OVER 60 YEARS OF VALUE CREATION',
     'hero.sub': 'Investments in Chile and the United States',
     'hero.btn': 'Discover our sectors',
     // Rubros
     'rubros.label': 'Our Sectors',
     'rubros.title': 'Strategic Diversification',
     'rubros.re': 'Real Estate Management',
-    'rubros.re_d': 'Management and leasing of commercial and residential properties',
+    'rubros.re_d': 'Management and leasing of commercial and residential assets, with a long-term, returns-focused approach.',
     'rubros.dev': 'Real Estate Development',
-    'rubros.dev_d': 'Comprehensive development of residential, commercial and mixed-use projects',
+    'rubros.dev_d': 'End-to-end development of residential, commercial and mixed-use projects, from conception to delivery.',
     'rubros.agr': 'Agriculture',
-    'rubros.agr_d': 'Forestry, agricultural exploitation and dairy production',
+    'rubros.agr_d': 'Forestry, farming and dairy production, with sustainable management of our estates.',
     'rubros.ene': 'Energy',
-    'rubros.ene_d': 'Financing and development of non-conventional renewable energy projects',
+    'rubros.ene_d': 'Financing and development of non-conventional renewable energy projects, contributing to a cleaner energy matrix.',
     'rubros.pe': 'Private Equity',
-    'rubros.pe_d': 'Private investment funds to finance and support innovative projects',
+    'rubros.pe_d': 'Private equity funds to finance and support the growth of innovative projects.',
     'rubros.fin': 'Financial Investments',
-    'rubros.fin_d': 'Portfolio management and participation in fixed and variable income financial instruments',
+    'rubros.fin_d': 'Portfolio management and participation in fixed- and variable-income instruments.',
     // Portafolio
     'port.label': 'Portfolio',
     'port.title': 'Featured Projects',
@@ -417,12 +436,12 @@ const i18n = {
     // Quiénes Somos
     'about.label': 'Our History',
     'about.title': 'About Us',
-    'about.p1': 'The beginnings of the business group date back to 1965 when its founder Valentín Cantergiani opened a food store under the name "Establecimientos Montecarlo" with an area of 38 sqm and two employees.',
-    'about.p2': 'Over the years, several more stores were opened. However, in 1982 the group decided to transform one of its most iconic locations in downtown Santiago, Chile, into a supermarket, naming it Supermercados Montecarlo.',
-    'about.p3': 'By 2004, this chain was one of the most important in the country, with over 16 points of sale, annual sales exceeding USD 235 million and more than 3,000 employees. It was known as one of the most efficient chains in the country.',
-    'about.p4': 'In November 2004, the group decided to sell the retail operation to Cencosud, retaining ownership of the stores and shopping centers, which were leased out.',
-    'about.p5': 'That same year, Inversiones Valcan was born with the primary objective of managing the cash flows from the sale operation.',
-    'about.p6': 'Since then, Valcan has diversified its investments, consolidating a portfolio in sectors such as real estate, agriculture, renewable energy, and holdings in various companies, remaining a family holding with a long-term vision and presence in Chile and the United States.',
+    'about.p1': 'The group\'s origins date back to 1965, when its founder, Valentín Cantergiani, opened a food store under the name "Establecimientos Montecarlo", with an area of 38 sqm and two employees.',
+    'about.p2': 'Over the years, new stores were added and, in 1982, the group transformed one of its most iconic locations —in downtown Santiago— into a supermarket, giving rise to Supermercados Montecarlo.',
+    'about.p3': 'By 2004, the chain was among the most important in the country: over 16 points of sale, annual sales exceeding USD 235 million and more than 3,000 employees, recognized as one of the most efficient operations in the sector.',
+    'about.p4': 'In November 2004, the group sold its retail operation to Cencosud, retaining ownership of the stores and shopping centers, which were then leased out.',
+    'about.p5': 'That same year, Inversiones Valcan was established to manage and grow the proceeds generated by the sale.',
+    'about.p6': 'Since then, Valcan has diversified its investments, consolidating a portfolio across real estate, agriculture, renewable energy and holdings in various companies, remaining a family-owned holding with a long-term vision and a presence in Chile and the United States.',
     'about.video_label': 'Institutional Video',
     'about.video_title': 'Get to Know Grupo Valcan',
     'about.video_fallback': 'Your browser does not support video playback.',
@@ -435,31 +454,31 @@ const i18n = {
     'timeline.label': 'Legacy',
     'timeline.title': 'Valcan Milestones',
     'tl.h1': 'Establecimientos Montecarlo',
-    'tl.p1': 'Valentín Cantergiani opens the first food store with 38 sqm and two employees',
+    'tl.p1': 'Valentín Cantergiani opens the first food store, with 38 sqm and two employees.',
     'tl.h2': 'Supermercados Montecarlo',
-    'tl.p2': 'The group transforms its flagship location in Santiago into a supermarket',
+    'tl.p2': 'The group transforms its flagship store in downtown Santiago into a supermarket.',
     'tl.h3': 'ASACH Award',
-    'tl.p3': 'Recognized as the outstanding chain of the year by the Chilean Supermarkets Association',
+    'tl.p3': 'Recognized as the outstanding chain of the year by the Chilean Supermarkets Association.',
     'tl.h4': 'Chamber of Commerce',
-    'tl.p4': 'National Chamber of Commerce award for retail excellence',
+    'tl.p4': 'Honored by the National Chamber of Commerce for its retail excellence.',
     'tl.h5': 'Valcan Inversiones is Born',
-    'tl.p5': 'Sale of the retail operation to Cencosud. Valcan is founded to manage the group\'s investments',
+    'tl.p5': 'The retail operation is sold to Cencosud and Valcan Inversiones is founded to manage the group\'s investments.',
     'tl.h6': 'Group Internationalization',
-    'tl.p6': 'The group expands its operations to the United States, marking the beginning of its international presence',
+    'tl.p6': 'The group expands into the United States, beginning its international presence.',
     'tl.h7': 'Diversified Holding',
-    'tl.p7': 'Over 40 years of track record with presence in Real Estate, Energy, Agriculture and Private Equity',
+    'tl.p7': 'Over 60 years of track record with presence in Real Estate, Energy, Agriculture and Private Equity',
     // Premios
     'awards.label': 'Legacy',
     'awards.title': 'Awards & Recognition',
-    'awards.intro': 'Among the achievements obtained in 22 years of retail, the following stand out:',
+    'awards.intro': 'Among the achievements reached over 22 years of retail operations, the following stand out:',
     'awards.t1': 'ASACH Award',
-    'awards.t1d': 'Outstanding chain of the year 1997',
+    'awards.t1d': 'Recognition as the outstanding chain of the year, 1997.',
     'awards.t2': 'National Chamber of Commerce',
-    'awards.t2d': 'Award year 2000',
+    'awards.t2d': 'Distinction awarded in 2000.',
     'awards.t3': 'Training Award',
-    'awards.t3d': 'Granted by the National Chamber of Commerce',
+    'awards.t3d': 'Granted by the National Chamber of Commerce.',
     // Footer
-    'footer.desc': 'Over 40 years building value with excellence, diversification and a world-class team.',
+    'footer.desc': 'Over 60 years building value with excellence, diversification and a world-class team.',
     'footer.companies': 'Companies',
     'footer.contact': 'Contact',
     'footer.copy': '&copy; 2026 Valcan Inversiones. All rights reserved.',
@@ -496,6 +515,25 @@ const i18n = {
     'emp.ab_d': 'Commercialization of wheeled goods',
     'emp.lg_t': 'Sociedad Agrícola La Laguna',
     'emp.lg_d': 'Forestry exploitation',
+    // Empresas page (actual content)
+    'empp.label': 'Ecosystem',
+    'empp.title1': 'Companies We Manage',
+    'empp.title2': 'Companies We Hold a Stake In',
+    'empp.se_intro': 'Manages the lease of six commercial assets strategically located across the Santiago Metropolitan Region:',
+    'empp.mc_intro': 'Manages the lease of three high-traffic commercial assets:',
+    'empp.vr': 'Manages a portfolio of real estate investments in Chile and abroad, focused on long-term value creation.',
+    'empp.iv': 'Develops and manages its own real estate projects, integrating every stage of the cycle, from conception to operation.',
+    'empp.li': 'Agricultural company focused on forestry and farming, with sustainable management of its estates.',
+    'empp.pr': "Operates the group's shopping centers and other assets, providing integrated services across operations, leasing, billing, collections, maintenance and contract management.",
+    'empp.mm': 'A well-established medical center in the Maipú district, located in the Jumbo Pajaritos building.',
+    'empp.cl': 'Finances and develops non-conventional renewable energy projects, contributing to the transition toward a cleaner energy matrix.',
+    'empp.lv': 'Dairy production, mainly cheeses, marketed under the Los Criadores and Longaví brands.',
+    'empp.cp': 'Manufacturer of biodegradable and compostable packaging solutions, committed to the environment and the circular economy.',
+    'empp.wn': "Development and manufacture of organic products, designed for today's conscious consumer.",
+    'empp.cf': 'Private Investment Fund that finances and supports the management of innovative, high-growth projects.',
+    'empp.sa': 'Develops residential and mixed-use real estate projects.',
+    'empp.hp': 'Private Investment Fund focused on the development of real estate projects.',
+    'empp.am': 'Brand of juices, purées and snacks made with 100% organic fruits and vegetables, free of preservatives, colorants and added sugar.',
     // Contacto page
     'contact.label': 'Get in Touch',
     'contact.title': 'Contact',
@@ -516,7 +554,7 @@ const i18n = {
     'work.v1': 'People First',
     'work.v1d': 'We believe that the key to success lies in people. We invest in the professional and personal development of every team member.',
     'work.v2': 'Excellence',
-    'work.v2d': 'Over 40 years of track record back us up. We work with the highest standards in every industry we operate in.',
+    'work.v2d': 'Over 60 years of track record back us up. We work with the highest standards in every industry we operate in.',
     'work.v3': 'Diversification',
     'work.v3d': 'Opportunities in Real Estate, Energy, Agriculture, Health and Private Equity. Your career can grow in multiple directions.',
     'work.form_label': 'Apply',
@@ -620,6 +658,44 @@ const proyectos = [
   { id: 'parking-mapocho', nombre: 'Mapocho', categoria: 'parking', destacado: false, imagen: 'estacionamiento1.jpg' },
   { id: 'parking-huerfanos', nombre: 'Huérfanos', categoria: 'parking', destacado: false, imagen: 'estacionamiento2.jpg' },
 ];
+
+// ===== UBICACIONES POR PROYECTO =====
+// c = ciudad/comuna (vacío => se muestra solo el país); p = país (CL | US)
+// Inferidas por CanterX a partir de los datos actuales — revisar y corregir donde corresponda.
+const paisLabel = { CL: { es: 'Chile', en: 'Chile' }, US: { es: 'EE.UU.', en: 'USA' } };
+const ubicaciones = {
+  'quilicura':        { c: 'Quilicura, Santiago', p: 'CL' },
+  'hilton':           { c: 'Miami, FL', p: 'US' },
+  'mapocho':          { c: 'Santiago', p: 'CL' },
+  'huerfanos':        { c: 'Santiago Centro', p: 'CL' },
+  'la-florida':       { c: 'La Florida, Santiago', p: 'CL' },
+  'cantagallo':       { c: 'Santiago', p: 'CL' },
+  'pajaritos':        { c: 'Maipú, Santiago', p: 'CL' },
+  'ciudad-satelite':  { c: 'Maipú, Santiago', p: 'CL' },
+  'mirador':          { c: 'Santiago', p: 'CL' },
+  'gran-santiago':    { c: 'Santiago', p: 'CL' },
+  'los-leones':       { c: 'Providencia, Santiago', p: 'CL' },
+  'concepcion':       { c: 'Concepción', p: 'CL' },
+  'la-invernada':     { c: 'Región del Maule', p: 'CL' },
+  'central-biomasa':  { c: '', p: 'CL' },
+  'dunas-tirua':      { c: 'Tirúa, Biobío', p: 'CL' },
+  'valle-central':    { c: 'Longaví, Maule', p: 'CL' },
+  'el-alba':          { c: 'La Florida, Santiago', p: 'CL' },
+  'la-cisterna':      { c: 'La Cisterna, Santiago', p: 'CL' },
+  'alameda':          { c: 'Santiago Centro', p: 'CL' },
+  'los-trapenses':    { c: 'Lo Barnechea, Santiago', p: 'CL' },
+  'apoquindo':        { c: 'Las Condes, Santiago', p: 'CL' },
+  'huston':           { c: 'Houston, TX', p: 'US' },
+  'campo-lonquimay':  { c: 'Lonquimay, Araucanía', p: 'CL' },
+  'fundo-montecarlo': { c: '', p: 'CL' },
+  'multimedical':     { c: 'Maipú, Santiago', p: 'CL' },
+  'ceroplas':         { c: '', p: 'CL' },
+  'amatime':          { c: '', p: 'CL' },
+  'wellnature':       { c: '', p: 'CL' },
+  'parking-mapocho':  { c: 'Santiago', p: 'CL' },
+  'parking-huerfanos':{ c: 'Santiago Centro', p: 'CL' },
+  // Sin ubicación confirmada (confirmar país/ciudad): 'vedao', 'monserrate'
+};
 
 let currentFilter = 'destacados';
 
@@ -789,6 +865,13 @@ function renderPortfolio() {
       ? `<div class="card-overlay"><p>${currentLang === 'en' && p.descripcionHoverEn ? p.descripcionHoverEn : p.descripcionHover}</p></div>`
       : '';
 
+    // Ubicación (ciudad + país) bajo el título
+    const loc = ubicaciones[p.id];
+    const locText = loc ? (loc.c ? loc.c + ', ' + paisLabel[loc.p][currentLang] : paisLabel[loc.p][currentLang]) : '';
+    const locHtml = locText
+      ? `<div class="card-loc" style="display:flex;align-items:center;gap:5px;margin-top:5px;color:rgba(255,255,255,0.88);font-size:12px;font-weight:400;text-shadow:0 1px 3px rgba(0,0,0,0.85);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:12px;height:12px;flex-shrink:0;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>${locText}</div>`
+      : '';
+
     if (hasImage) {
       const badgeWrap = `<div style="display:inline-flex;gap:8px;">${catBadge}${extraBadges}</div>`;
 
@@ -798,7 +881,10 @@ function renderPortfolio() {
   ${hoverOverlay}
   <div style="position:relative;z-index:2;padding:${contentPad};display:flex;flex-direction:column;justify-content:space-between;height:100%;box-sizing:border-box;">
     ${badgeWrap}
-    <div class="${titleClass}" style="${titleStyle}">${p.nombre}</div>
+    <div>
+      <div class="${titleClass}" style="${titleStyle}">${p.nombre}</div>
+      ${locHtml}
+    </div>
   </div>
 </div>`;
     } else {
@@ -806,7 +892,10 @@ function renderPortfolio() {
       return `<div class="portfolio-card${heroClass}" style="${gridCol}${gridRow}background:linear-gradient(135deg,#3a4a7a 0%,#2a3a6a 100%);border-radius:12px;padding:1rem;min-height:${minHeight};display:flex;flex-direction:column;justify-content:space-between;border:1px solid rgba(175,169,236,0.3);box-sizing:border-box;position:relative;overflow:hidden;">
     ${hoverOverlay}
     ${badgeRow}
-    <div class="${titleClass}" style="${titleStyle}">${p.nombre}</div>
+    <div>
+      <div class="${titleClass}" style="${titleStyle}">${p.nombre}</div>
+      ${locHtml}
+    </div>
 </div>`;
     }
   }).join('\n');
