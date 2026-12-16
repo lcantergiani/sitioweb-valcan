@@ -87,29 +87,43 @@
           </div>
         </div>
         <div class="contacto__right fade-up">
-          <form class="contacto__form" onsubmit="event.preventDefault(); alert('Mensaje enviado. Gracias por contactarnos.');">
+          <!-- Formspree: reemplazá "TU_ENDPOINT" por el ID real del formulario (ver instrucciones) -->
+          <form class="contacto__form" action="https://formspree.io/f/TU_ENDPOINT" method="POST" data-ajax>
             <h3 data-i18n="contact.form_title">Envíanos un mensaje</h3>
+            <input type="hidden" name="_subject" value="Contacto web — Valcan">
+            <!-- honeypot antispam: no tocar -->
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;">
             <div class="form__group">
-              <input type="text" placeholder="Nombre completo" data-i18n-ph="contact.ph_name" required>
+              <input type="text" name="nombre" placeholder="Nombre completo" data-i18n-ph="contact.ph_name" required>
             </div>
             <div class="form__group">
-              <input type="email" placeholder="Email" data-i18n-ph="contact.ph_email" required>
+              <input type="email" name="email" placeholder="Email" data-i18n-ph="contact.ph_email" required>
             </div>
             <div class="form__group">
-              <input type="tel" placeholder="Teléfono" data-i18n-ph="contact.ph_phone">
+              <input type="tel" name="telefono" placeholder="Teléfono" data-i18n-ph="contact.ph_phone">
             </div>
             <div class="form__group">
-              <input type="text" placeholder="Asunto" data-i18n-ph="contact.ph_subject" required>
+              <input type="text" name="asunto" placeholder="Asunto" data-i18n-ph="contact.ph_subject" required>
             </div>
             <div class="form__group">
-              <textarea placeholder="Mensaje" data-i18n-ph="contact.ph_message" rows="5" required></textarea>
+              <textarea name="mensaje" placeholder="Mensaje" data-i18n-ph="contact.ph_message" rows="5" required></textarea>
+            </div>
+            <div class="form__consent">
+              <input type="checkbox" name="consentimiento" id="consent-contacto" required>
+              <label for="consent-contacto" data-i18n="consent.label">He leído y acepto la <a href="privacidad.html">Política de Privacidad</a> y el tratamiento de mis datos personales conforme a ella.</label>
             </div>
             <button type="submit" class="form__btn" data-i18n="contact.send">Enviar mensaje</button>
+            <div class="form__status" style="display:none;"></div>
           </form>
         </div>
       </div>
       <div class="contacto__mapa fade-up">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3330.0!2d-70.5817!3d-33.4167!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662cf6388a2e4e1%3A0x0!2sAlc%C3%A1ntara%20200%2C%20Las%20Condes%2C%20Santiago!5e0!3m2!1ses!2scl!4v1" width="100%" height="400" style="border:0; border-radius:10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <!-- El src real se carga solo tras aceptar cookies (ver main.js) -->
+        <iframe data-cookiesrc="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3330.0!2d-70.5817!3d-33.4167!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662cf6388a2e4e1%3A0x0!2sAlc%C3%A1ntara%20200%2C%20Las%20Condes%2C%20Santiago!5e0!3m2!1ses!2scl!4v1" src="about:blank" width="100%" height="400" style="border:0; border-radius:10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="contacto__mapa-placeholder" id="mapaPlaceholder">
+          <p data-i18n="cookie.map_blocked">El mapa se mostrará cuando aceptes las cookies de Google Maps.</p>
+          <button type="button" class="form__btn" id="mapaLoadBtn" data-i18n="cookie.map_load">Cargar mapa y aceptar cookies</button>
+        </div>
       </div>
     </div>
   </section>
@@ -139,6 +153,7 @@
             <li>Alcántara 200 of. 502, Las Condes</li>
             <li><a href="mailto:contacto@valcan.cl">contacto@valcan.cl</a></li>
             <li><a href="tel:+56222996600">+56(2) 2299-6600</a></li>
+            <li><a href="privacidad.html" data-i18n="footer.privacy">Política de Privacidad</a></li>
           </ul>
           <div class="footer__social">
             <a href="#" aria-label="LinkedIn">

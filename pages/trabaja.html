@@ -84,31 +84,36 @@
     <div class="section__container">
       <p class="section__label section__label--light" data-i18n="work.form_label">Postula</p>
       <h2 class="section__title section__title--light" data-i18n="work.form_title">Formulario de Postulación</h2>
-      <form class="trabaja-form fade-up" onsubmit="event.preventDefault(); alert('Postulación enviada. Te contactaremos pronto.');">
+      <!-- Formspree: reemplazá "TU_ENDPOINT" por el ID real del formulario (ver instrucciones).
+           Nota: el adjunto de CV requiere el plan pago de Formspree (ver nota al pie). -->
+      <form class="trabaja-form fade-up" action="https://formspree.io/f/TU_ENDPOINT" method="POST" data-ajax>
+        <input type="hidden" name="_subject" value="Postulación (Trabaja con Nosotros) — Valcan">
+        <!-- honeypot antispam: no tocar -->
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;">
         <div class="form__row">
           <div class="form__group">
-            <input type="text" placeholder="Nombre completo" data-i18n-ph="work.ph_name" required>
+            <input type="text" name="nombre" placeholder="Nombre completo" data-i18n-ph="work.ph_name" required>
           </div>
           <div class="form__group">
-            <input type="email" placeholder="Email" data-i18n-ph="work.ph_email" required>
+            <input type="email" name="email" placeholder="Email" data-i18n-ph="work.ph_email" required>
           </div>
         </div>
         <div class="form__row">
           <div class="form__group">
-            <input type="tel" placeholder="Teléfono" data-i18n-ph="work.ph_phone">
+            <input type="tel" name="telefono" placeholder="Teléfono" data-i18n-ph="work.ph_phone">
           </div>
           <div class="form__group">
-            <input type="text" placeholder="Cargo de interés" data-i18n-ph="work.ph_position" required>
+            <input type="text" name="cargo" placeholder="Cargo de interés" data-i18n-ph="work.ph_position" required>
           </div>
         </div>
         <div class="form__group">
-          <textarea placeholder="Cuéntanos sobre ti y por qué te gustaría trabajar en Valcan" data-i18n-ph="work.ph_message" rows="5" required></textarea>
+          <textarea name="mensaje" placeholder="Cuéntanos sobre ti y por qué te gustaría trabajar en Valcan" data-i18n-ph="work.ph_message" rows="5" required></textarea>
         </div>
         <div class="form__group form__group--file">
           <label class="form__file-label">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M21.44 11.05l-9.19 9.19a6 6 0 01-8.49-8.49l9.19-9.19a4 4 0 015.66 5.66l-9.2 9.19a2 2 0 01-2.83-2.83l8.49-8.48"/></svg>
             <span data-i18n="work.attach">Adjuntar CV (PDF, DOC)</span>
-            <input type="file" accept=".pdf,.doc,.docx" hidden>
+            <input type="file" name="cv" accept=".pdf,.doc,.docx" hidden>
           </label>
         </div>
         <div class="form__consent">
@@ -122,9 +127,10 @@
           <p><strong>Legitimación:</strong> Su consentimiento explícito al marcar esta casilla.</p>
           <p><strong>Duración:</strong> Conservaremos su currículum por un plazo máximo de 12 meses desde su recepción, tras el cual será eliminado de forma segura.</p>
           <p><strong>Derechos:</strong> Puede acceder, rectificar, suprimir sus datos y oponerse a su tratamiento enviando un correo a scarlett.parra@valcan.cl.</p>
-          <p>Para más detalles, consulte nuestra <a href="#">Política de Privacidad de Candidatos</a>.</p>
+          <p>Para más detalles, consulte nuestra <a href="privacidad.html">Política de Privacidad de Candidatos</a>.</p>
         </div>
         <button type="submit" class="form__btn" data-i18n="work.send">Enviar postulación</button>
+        <div class="form__status" style="display:none;"></div>
       </form>
     </div>
   </section>
@@ -154,6 +160,7 @@
             <li>Alcántara 200 of. 502, Las Condes</li>
             <li><a href="mailto:contacto@valcan.cl">contacto@valcan.cl</a></li>
             <li><a href="tel:+56222996600">+56(2) 2299-6600</a></li>
+            <li><a href="privacidad.html" data-i18n="footer.privacy">Política de Privacidad</a></li>
           </ul>
           <div class="footer__social">
             <a href="#" aria-label="LinkedIn">

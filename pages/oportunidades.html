@@ -257,9 +257,11 @@
       <h3 class="oport-modal__title" id="oportModalTitle" data-i18n="oport.form_title">Consulta de Oportunidad</h3>
       <p class="oport-modal__subtitle" data-i18n="oport.form_subtitle">Completa el formulario y te contactaremos a la brevedad.</p>
 
-      <!-- Formspree: reemplazar action="" por la URL de Formspree (ej: https://formspree.io/f/xxxxxx) -->
-      <form class="oport-form" action="" method="POST">
-        <input type="hidden" name="_subject" value="Nueva consulta de oportunidades Valcan">
+      <!-- Formspree: reemplazá "TU_ENDPOINT" por el ID real del formulario (ver instrucciones) -->
+      <form class="oport-form" action="https://formspree.io/f/TU_ENDPOINT" method="POST" data-ajax>
+        <input type="hidden" name="_subject" value="Consulta Locales y Terrenos — Valcan">
+        <!-- honeypot antispam: no tocar -->
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;">
         <div class="form__group">
           <input type="text" name="nombre" placeholder="Nombre completo" data-i18n-ph="oport.ph_name" required>
         </div>
@@ -275,7 +277,12 @@
         <div class="form__group">
           <textarea name="mensaje" placeholder="Mensaje" data-i18n-ph="oport.ph_message" rows="4"></textarea>
         </div>
+        <div class="form__consent">
+          <input type="checkbox" name="consentimiento" id="consent-oport" required>
+          <label for="consent-oport" data-i18n="consent.label">He leído y acepto la <a href="privacidad.html">Política de Privacidad</a> y el tratamiento de mis datos personales conforme a ella.</label>
+        </div>
         <button type="submit" class="form__btn" data-i18n="oport.form_send">Enviar consulta</button>
+        <div class="form__status" style="display:none;"></div>
       </form>
     </div>
   </div>
@@ -305,6 +312,7 @@
             <li>Alcántara 200 of. 502, Las Condes</li>
             <li><a href="mailto:contacto@valcan.cl">contacto@valcan.cl</a></li>
             <li><a href="tel:+56222996600">+56(2) 2299-6600</a></li>
+            <li><a href="privacidad.html" data-i18n="footer.privacy">Política de Privacidad</a></li>
           </ul>
           <div class="footer__social">
             <a href="#" aria-label="LinkedIn">

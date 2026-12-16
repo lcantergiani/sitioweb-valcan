@@ -261,6 +261,16 @@ const i18n = {
     'footer.companies': 'Empresas',
     'footer.contact': 'Contacto',
     'footer.copy': '&copy; 2026 Valcan Inversiones. Todos los derechos reservados.',
+    'footer.privacy': 'Política de Privacidad',
+    // Consentimiento de datos (formularios Contacto y Locales/Terrenos)
+    'consent.label': 'He leído y acepto la <a href="privacidad.html">Política de Privacidad</a> y el tratamiento de mis datos personales conforme a ella.',
+    // Banner de cookies
+    'cookie.text': 'Usamos cookies técnicas necesarias y, con tu consentimiento, cookies de terceros (como Google Maps).',
+    'cookie.link': 'Política de Privacidad',
+    'cookie.accept': 'Aceptar',
+    'cookie.reject': 'Rechazar',
+    'cookie.map_blocked': 'El mapa se mostrará cuando aceptes las cookies de Google Maps.',
+    'cookie.map_load': 'Cargar mapa y aceptar cookies',
     // Empresas page
     'emp.label': 'Ecosistema',
     'emp.title': 'Nuestras Empresas',
@@ -346,7 +356,7 @@ const i18n = {
     'work.ph_position': 'Cargo de interés',
     'work.ph_message': 'Cuéntanos sobre ti y por qué te gustaría trabajar en Valcan',
     'work.consent_label': 'Acepto el tratamiento de mis datos personales.',
-    'work.privacy_info': '<p><strong>Información básica sobre protección de datos:</strong></p><p><strong>Responsable:</strong> Valcan Inversiones Limitada.</p><p><strong>Finalidad:</strong> Gestionar su postulación en nuestros procesos de selección de personal presentes o futuros.</p><p><strong>Legitimación:</strong> Su consentimiento explícito al marcar esta casilla.</p><p><strong>Duración:</strong> Conservaremos su currículum por un plazo máximo de 12 meses desde su recepción, tras el cual será eliminado de forma segura.</p><p><strong>Derechos:</strong> Puede acceder, rectificar, suprimir sus datos y oponerse a su tratamiento enviando un correo a scarlett.parra@valcan.cl.</p><p>Para más detalles, consulte nuestra <a href="#">Política de Privacidad de Candidatos</a>.</p>'
+    'work.privacy_info': '<p><strong>Información básica sobre protección de datos:</strong></p><p><strong>Responsable:</strong> Valcan Inversiones Limitada.</p><p><strong>Finalidad:</strong> Gestionar su postulación en nuestros procesos de selección de personal presentes o futuros.</p><p><strong>Legitimación:</strong> Su consentimiento explícito al marcar esta casilla.</p><p><strong>Duración:</strong> Conservaremos su currículum por un plazo máximo de 12 meses desde su recepción, tras el cual será eliminado de forma segura.</p><p><strong>Derechos:</strong> Puede acceder, rectificar, suprimir sus datos y oponerse a su tratamiento enviando un correo a scarlett.parra@valcan.cl.</p><p>Para más detalles, consulte nuestra <a href="privacidad.html">Política de Privacidad de Candidatos</a>.</p>'
   },
   en: {
     // Nav
@@ -482,6 +492,16 @@ const i18n = {
     'footer.companies': 'Companies',
     'footer.contact': 'Contact',
     'footer.copy': '&copy; 2026 Valcan Inversiones. All rights reserved.',
+    'footer.privacy': 'Privacy Policy',
+    // Data consent (Contact and Spaces & Land forms)
+    'consent.label': 'I have read and accept the <a href="privacidad.html">Privacy Policy</a> and the processing of my personal data in accordance with it.',
+    // Cookie banner
+    'cookie.text': 'We use necessary technical cookies and, with your consent, third-party cookies (such as Google Maps).',
+    'cookie.link': 'Privacy Policy',
+    'cookie.accept': 'Accept',
+    'cookie.reject': 'Decline',
+    'cookie.map_blocked': 'The map will be shown once you accept Google Maps cookies.',
+    'cookie.map_load': 'Load map and accept cookies',
     // Empresas page
     'emp.label': 'Ecosystem',
     'emp.title': 'Our Companies',
@@ -567,7 +587,7 @@ const i18n = {
     'work.ph_position': 'Position of interest',
     'work.ph_message': 'Tell us about yourself and why you would like to work at Valcan',
     'work.consent_label': 'I accept the processing of my personal data.',
-    'work.privacy_info': '<p><strong>Basic information on data protection:</strong></p><p><strong>Data Controller:</strong> Valcan Inversiones Limitada.</p><p><strong>Purpose:</strong> To manage your application in our current or future personnel selection processes.</p><p><strong>Legal basis:</strong> Your explicit consent by checking this box.</p><p><strong>Retention:</strong> We will keep your CV for a maximum period of 12 months from its receipt, after which it will be securely deleted.</p><p><strong>Rights:</strong> You may access, rectify, delete your data and object to its processing by sending an email to scarlett.parra@valcan.cl.</p><p>For more details, please see our <a href="#">Candidate Privacy Policy</a>.</p>'
+    'work.privacy_info': '<p><strong>Basic information on data protection:</strong></p><p><strong>Data Controller:</strong> Valcan Inversiones Limitada.</p><p><strong>Purpose:</strong> To manage your application in our current or future personnel selection processes.</p><p><strong>Legal basis:</strong> Your explicit consent by checking this box.</p><p><strong>Retention:</strong> We will keep your CV for a maximum period of 12 months from its receipt, after which it will be securely deleted.</p><p><strong>Rights:</strong> You may access, rectify, delete your data and object to its processing by sending an email to scarlett.parra@valcan.cl.</p><p>For more details, please see our <a href="privacidad.html">Candidate Privacy Policy</a>.</p>'
   }
 };
 
@@ -904,6 +924,107 @@ function renderPortfolio() {
 
 renderFilters();
 renderPortfolio();
+
+// ===== ENVÍO DE FORMULARIOS (Formspree AJAX) =====
+// Intercepta los <form data-ajax>, envía sin recargar la página y muestra estado.
+document.querySelectorAll('form[data-ajax]').forEach(form => {
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const action = form.getAttribute('action') || '';
+    const btn = form.querySelector('[type="submit"]');
+    const statusEl = form.querySelector('.form__status');
+    const t = (es, en) => (currentLang === 'en' ? en : es);
+    const setStatus = (msg, ok) => {
+      if (!statusEl) return;
+      statusEl.textContent = msg;
+      statusEl.className = 'form__status ' + (ok ? 'form__status--ok' : 'form__status--err');
+      statusEl.style.display = 'block';
+    };
+
+    // Endpoint aún sin configurar (placeholder)
+    if (!action || action.includes('TU_ENDPOINT')) {
+      setStatus(t('El formulario aún no está configurado. Contacta al administrador del sitio.',
+                  'The form is not configured yet. Please contact the site administrator.'), false);
+      return;
+    }
+
+    const original = btn ? btn.textContent : '';
+    if (btn) { btn.disabled = true; btn.textContent = t('Enviando…', 'Sending…'); }
+    try {
+      const res = await fetch(action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        form.reset();
+        setStatus(t('¡Gracias! Tu mensaje fue enviado. Te contactaremos a la brevedad.',
+                    'Thank you! Your message has been sent. We will get back to you shortly.'), true);
+      } else {
+        setStatus(t('Hubo un problema al enviar. Por favor, intenta nuevamente.',
+                    'There was a problem sending the form. Please try again.'), false);
+      }
+    } catch (err) {
+      setStatus(t('Error de conexión. Por favor, intenta nuevamente.',
+                  'Network error. Please try again.'), false);
+    } finally {
+      if (btn) { btn.disabled = false; btn.textContent = original; }
+    }
+  });
+});
+
+// ===== BANNER DE COOKIES + carga condicional de terceros (Google Maps) =====
+(function cookieConsent() {
+  const CONSENT_KEY = 'valcan_cookies';
+  const loadThirdParty = () => {
+    document.querySelectorAll('iframe[data-cookiesrc]').forEach(f => {
+      const real = f.getAttribute('data-cookiesrc');
+      if (real && f.getAttribute('src') !== real) f.src = real;
+    });
+    document.querySelectorAll('.contacto__mapa-placeholder').forEach(p => { p.style.display = 'none'; });
+  };
+
+  const choice = localStorage.getItem(CONSENT_KEY);
+  if (choice === 'accepted') loadThirdParty();
+
+  // Botón dentro del placeholder del mapa (página de contacto)
+  const mapBtn = document.getElementById('mapaLoadBtn');
+  if (mapBtn) {
+    mapBtn.addEventListener('click', () => {
+      localStorage.setItem(CONSENT_KEY, 'accepted');
+      loadThirdParty();
+      const b = document.getElementById('cookieBanner');
+      if (b) b.remove();
+    });
+  }
+
+  if (choice) return; // ya decidió: no mostramos el banner
+
+  const t = (k) => (i18n[currentLang] && i18n[currentLang][k]) || i18n.es[k] || '';
+  const privacyHref = location.pathname.includes('/pages/') ? 'privacidad.html' : 'pages/privacidad.html';
+
+  const banner = document.createElement('div');
+  banner.id = 'cookieBanner';
+  banner.className = 'cookie-banner';
+  banner.innerHTML =
+    '<p class="cookie-banner__text"><span data-i18n="cookie.text">' + t('cookie.text') + '</span> ' +
+      '<a href="' + privacyHref + '" data-i18n="cookie.link">' + t('cookie.link') + '</a></p>' +
+    '<div class="cookie-banner__actions">' +
+      '<button type="button" class="cookie-banner__btn cookie-banner__btn--reject" data-i18n="cookie.reject">' + t('cookie.reject') + '</button>' +
+      '<button type="button" class="cookie-banner__btn cookie-banner__btn--accept" data-i18n="cookie.accept">' + t('cookie.accept') + '</button>' +
+    '</div>';
+  document.body.appendChild(banner);
+
+  banner.querySelector('.cookie-banner__btn--accept').addEventListener('click', () => {
+    localStorage.setItem(CONSENT_KEY, 'accepted');
+    loadThirdParty();
+    banner.remove();
+  });
+  banner.querySelector('.cookie-banner__btn--reject').addEventListener('click', () => {
+    localStorage.setItem(CONSENT_KEY, 'rejected');
+    banner.remove();
+  });
+})();
 
 // Apply saved language on load (must run after data arrays and render functions)
 const savedLang = localStorage.getItem('valcan_lang');

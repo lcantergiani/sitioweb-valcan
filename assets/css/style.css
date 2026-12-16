@@ -1734,10 +1734,15 @@ body {
 }
 
 .form__consent label {
-  color: rgba(255, 255, 255, 0.85);
+  color: #555;
   font-size: 0.9rem;
   line-height: 1.5;
   cursor: pointer;
+}
+
+/* El formulario de Trabaja va sobre fondo oscuro: texto claro */
+.trabaja-form .form__consent label {
+  color: rgba(255, 255, 255, 0.85);
 }
 
 .form__privacy-info {
@@ -2029,4 +2034,102 @@ body {
   font-size: 0.9rem;
   margin-bottom: 1.5rem;
   line-height: 1.6;
+}
+
+/* ===== Mensajes de estado de formularios ===== */
+.form__status {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.form__status--ok {
+  background: rgba(61, 191, 138, 0.12);
+  color: #1f8f63;
+  border: 1px solid rgba(61, 191, 138, 0.4);
+}
+
+.form__status--err {
+  background: rgba(214, 69, 69, 0.1);
+  color: #c0392b;
+  border: 1px solid rgba(214, 69, 69, 0.35);
+}
+
+/* ===== Banner de cookies ===== */
+.cookie-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2000;
+  background: #0f2452;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.25);
+}
+
+.cookie-banner__text {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  max-width: 760px;
+  margin: 0;
+}
+
+.cookie-banner__text a {
+  color: var(--teal);
+}
+
+.cookie-banner__actions {
+  display: flex;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+
+.cookie-banner__btn {
+  padding: 0.55rem 1.2rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+.cookie-banner__btn--accept {
+  background: var(--teal);
+  color: #fff;
+}
+
+.cookie-banner__btn--reject {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Placeholder del mapa mientras no se aceptan cookies */
+.contacto__mapa {
+  position: relative;
+}
+
+.contacto__mapa-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  text-align: center;
+  background: #eef1f6;
+  border-radius: 10px;
+  padding: 1.5rem;
+  color: #555;
+  font-size: 0.95rem;
 }
