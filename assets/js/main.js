@@ -190,6 +190,8 @@ const i18n = {
     'port.cat_inv': 'Inversiones',
     'port.cat_pe': 'PRIVATE EQUITY',
     'port.cat_parking': 'PARKING',
+    'port.cat_may': 'MAYORISTAS',
+    'port.cat_gas': 'GASTRONOMÍA',
     'port.energia': 'Energía Renovable',
     'port.tab_destacados': 'Destacados',
     'port.tab_retail': 'Retail',
@@ -199,6 +201,8 @@ const i18n = {
     'port.tab_energia': 'Energía',
     'port.tab_pe': 'Private Equity',
     'port.tab_parking': 'Parking',
+    'port.tab_mayoristas': 'Mayoristas',
+    'port.tab_gastronomia': 'Gastronomía',
     'port.badge_dev': 'EN DESARROLLO',
     'port.stat1': 'M² GLA RETAIL',
     'port.stat1_m': 'M² GLA RETAIL',
@@ -421,6 +425,8 @@ const i18n = {
     'port.cat_inv': 'Investments',
     'port.cat_pe': 'PRIVATE EQUITY',
     'port.cat_parking': 'PARKING',
+    'port.cat_may': 'WHOLESALE',
+    'port.cat_gas': 'DINING',
     'port.energia': 'Renewable Energy',
     'port.tab_destacados': 'Featured',
     'port.tab_retail': 'Retail',
@@ -430,6 +436,8 @@ const i18n = {
     'port.tab_energia': 'Energy',
     'port.tab_pe': 'Private Equity',
     'port.tab_parking': 'Parking',
+    'port.tab_mayoristas': 'Wholesale',
+    'port.tab_gastronomia': 'Dining',
     'port.badge_dev': 'IN DEVELOPMENT',
     'port.stat1': 'SQM GLA RETAIL',
     'port.stat1_m': 'SQM GLA RETAIL',
@@ -633,6 +641,8 @@ const catConfig = {
   'energia':      { i18nKey: 'port.cat_ene', bg: 'rgba(200,170,100,0.2)',  color: '#D4BC7A' },
   'private-equity': { i18nKey: 'port.cat_pe', bg: 'rgba(170,140,180,0.22)', color: '#C5AACB' },
   'parking':        { i18nKey: 'port.cat_parking', bg: 'rgba(130,170,200,0.22)', color: '#8BB8D6' },
+  'mayoristas':     { i18nKey: 'port.cat_may', bg: 'rgba(220,150,90,0.2)',   color: '#E0A96E' },
+  'gastronomia':    { i18nKey: 'port.cat_gas', bg: 'rgba(210,120,110,0.22)', color: '#D98C7E' },
 };
 
 const proyectos = [
@@ -677,6 +687,15 @@ const proyectos = [
   { id: 'wellnature', nombre: 'Wellnature', categoria: 'private-equity', destacado: false, imagen: 'wellnature.png' },
   { id: 'parking-mapocho', nombre: 'Mapocho', categoria: 'parking', destacado: false, imagen: 'estacionamiento1.jpg' },
   { id: 'parking-huerfanos', nombre: 'Huérfanos', categoria: 'parking', destacado: false, imagen: 'estacionamiento2.jpg' },
+  // Retail — locales adicionales (sin foto por ahora)
+  { id: 'milan', nombre: 'Milán', categoria: 'retail', destacado: false, imagen: null },
+  { id: 'macul', nombre: 'Macul', categoria: 'retail', destacado: false, imagen: null },
+  // Mayoristas (sin foto por ahora)
+  { id: 'may-san-pablo', nombre: 'Local 07 — San Pablo', categoria: 'mayoristas', destacado: false, imagen: null },
+  { id: 'may-jjp-7074', nombre: 'Local 08 — J. J. Pérez', categoria: 'mayoristas', destacado: false, imagen: null },
+  { id: 'may-jjp-7269', nombre: 'Local 09 — J. J. Pérez', categoria: 'mayoristas', destacado: false, imagen: null },
+  // Gastronomía (sin foto por ahora)
+  { id: 'catari', nombre: 'Catarí', categoria: 'gastronomia', destacado: false, imagen: null },
 ];
 
 // ===== UBICACIONES POR PROYECTO =====
@@ -714,6 +733,12 @@ const ubicaciones = {
   'wellnature':       { c: '', p: 'CL' },
   'parking-mapocho':  { c: 'Santiago', p: 'CL' },
   'parking-huerfanos':{ c: 'Santiago Centro', p: 'CL' },
+  'milan':            { c: 'José Joaquín Pérez 7259, Santiago', p: 'CL' },
+  'macul':            { c: 'José Pedro Alessandri 1132, Macul', p: 'CL' },
+  'may-san-pablo':    { c: 'San Pablo 8860, Santiago', p: 'CL' },
+  'may-jjp-7074':     { c: 'José Joaquín Pérez 7074, Santiago', p: 'CL' },
+  'may-jjp-7269':     { c: 'José Joaquín Pérez 7269, Santiago', p: 'CL' },
+  'catari':           { c: 'Plaza San Valentín', p: 'CL' },
   // Sin ubicación confirmada (confirmar país/ciudad): 'vedao', 'monserrate'
 };
 
@@ -722,6 +747,8 @@ let currentFilter = 'destacados';
 const filterTabs = [
   { key: 'destacados', i18nKey: 'port.tab_destacados' },
   { key: 'retail', i18nKey: 'port.tab_retail' },
+  { key: 'mayoristas', i18nKey: 'port.tab_mayoristas' },
+  { key: 'gastronomia', i18nKey: 'port.tab_gastronomia' },
   { key: 'residencial', i18nKey: 'port.tab_residencial' },
   { key: 'parking', i18nKey: 'port.tab_parking' },
   { key: 'hoteleria', i18nKey: 'port.tab_hoteleria' },
@@ -814,6 +841,18 @@ const statsByCategory = {
     { v: '+10', l: { es: 'Ubicaciones', en: 'Locations' } },
     { v: { es: 'Urbana', en: 'Urban' }, sm: true, l: { es: 'Cobertura', en: 'Coverage' } },
     { v: { es: 'Continua', en: 'Continuous' }, sm: true, l: { es: 'Operación', en: 'Operation' } }
+  ],
+  'mayoristas': [
+    { v: '3', l: { es: 'Locales', en: 'Stores' } },
+    { v: { es: 'Arriendo', en: 'Leasing' }, sm: true, l: { es: 'Modalidad', en: 'Model' } },
+    { v: 'Santiago', sm: true, l: { es: 'Ubicación', en: 'Location' } },
+    { v: { es: 'Comercial', en: 'Commercial' }, sm: true, l: { es: 'Uso', en: 'Use' } }
+  ],
+  'gastronomia': [
+    { v: '1', l: { es: 'Local', en: 'Venue' } },
+    { v: 'Catarí', sm: true, l: { es: 'Marca', en: 'Brand' } },
+    { v: 'Plaza San Valentín', sm: true, l: { es: 'Ubicación', en: 'Location' } },
+    { v: { es: 'Gastronomía', en: 'Dining' }, sm: true, l: { es: 'Rubro', en: 'Sector' } }
   ]
 };
 
